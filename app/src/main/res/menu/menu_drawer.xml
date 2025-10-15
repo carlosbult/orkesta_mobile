@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group
+        android:checkableBehavior="single">
+
+        <item
+        android:id="@+id/nav_home"
+        android:visible="false"
+        android:icon="@drawable/ic_menu_home"
+        android:title="Inicio" />
+
+        <item
+            android:id="@+id/nav_client"
+
+            android:icon="@drawable/ic_menu_client"
+            android:title="Cliente" />
+
+        <item
+            android:id="@+id/nav_about"
+
+            android:icon="@drawable/ic_menu_info"
+            android:title="Acerca de" />
+
+        <item
+            android:id="@+id/nav_pre_invoice"
+
+            android:icon="@drawable/ic_menu_invoice"
+            android:title="Pre-factura" />
+    </group>
+
+</menu>
